@@ -1,0 +1,227 @@
+{
+  "app": "postit-mini",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00Z",
+  "apikeys": [
+    {
+      "id": "demo01",
+      "type": "ai",
+      "name": "OpenAI 업무용",
+      "provider": "OpenAI",
+      "key": "sk-demo-XoEpSHo5icEmPQ3U3quCaITW2fsh",
+      "start": "2025-05-19",
+      "end": "2027-05-19",
+      "memo": "가상 테스트 키 · 월간 (종량제) 구독",
+      "created": 1797724800000
+    },
+    {
+      "id": "demo02",
+      "type": "ai",
+      "name": "Claude 개발",
+      "provider": "Anthropic",
+      "key": "sk-ant-demo-sbAiwyHwHkJc1pTwiCINFgtVrs38",
+      "start": "2026-02-28",
+      "end": "2027-02-28",
+      "memo": "가상 테스트 키 · 월간 (종량제) 구독",
+      "created": 1797721200000
+    },
+    {
+      "id": "demo03",
+      "type": "ai",
+      "name": "Gemini 테스트",
+      "provider": "Google",
+      "key": "AIzaDEMOObHM3xtHB5DZ5QCewiTlcenpQR9B",
+      "start": "2025-02-10",
+      "end": "2027-02-10",
+      "memo": "가상 테스트 키 · 월간 구독",
+      "created": 1797717600000
+    },
+    {
+      "id": "demo04",
+      "type": "ai",
+      "name": "Mistral 실험",
+      "provider": "Mistral",
+      "key": "mis_demo_Av7sszfNO2RLaWIM4zpfKtF0Mmfs",
+      "start": "2024-11-10",
+      "end": "2026-11-10",
+      "memo": "가상 테스트 키 · 연간 (팀) 구독",
+      "created": 1797714000000
+    },
+    {
+      "id": "demo05",
+      "type": "ai",
+      "name": "이미지 생성 API",
+      "provider": "Stability",
+      "key": "sk-stab-demo-6bUhtpbZbfCTLsXThxNJ4fdS2jwZ",
+      "start": "2026-01-02",
+      "end": "2027-01-02",
+      "memo": "가상 테스트 키 · 연간 (팀) 구독",
+      "created": 1797710400000
+    },
+    {
+      "id": "demo06",
+      "type": "cloud",
+      "name": "AWS 운영",
+      "provider": "Amazon",
+      "key": "AKIADEMOUzKkFJhJAtUs9f838ERVfoWQCS0X",
+      "start": "2026-04-19",
+      "end": "2027-04-19",
+      "memo": "가상 테스트 키 · 연간 (팀) 구독",
+      "created": 1797706800000
+    },
+    {
+      "id": "demo07",
+      "type": "cloud",
+      "name": "GCP 스테이징",
+      "provider": "Google Cloud",
+      "key": "gcp_demo_toDjRquWWJ1htVntKwh7mmQPPGlz",
+      "start": "2026-03-18",
+      "end": "2027-03-18",
+      "memo": "가상 테스트 키 · 연간 구독",
+      "created": 1797703200000
+    },
+    {
+      "id": "demo08",
+      "type": "cloud",
+      "name": "Azure 백업",
+      "provider": "Microsoft",
+      "key": "az_demo_BXjLZWZc1mvDysdxqgvNe2kZE7eg",
+      "start": "2025-11-15",
+      "end": "2027-11-15",
+      "memo": "가상 테스트 키 · 연간 구독",
+      "created": 1797699600000
+    },
+    {
+      "id": "demo09",
+      "type": "cloud",
+      "name": "Cloudflare DNS",
+      "provider": "Cloudflare",
+      "key": "cf_demo_0AHbPTMAaj1jFw1uWL9WCph1ECby",
+      "start": "2025-09-21",
+      "end": "2026-09-21",
+      "memo": "가상 테스트 키 · 분기 구독",
+      "created": 1797696000000
+    },
+    {
+      "id": "demo10",
+      "type": "payment",
+      "name": "결제 운영",
+      "provider": "Toss Payments",
+      "key": "live_sk_demo_nGfrgCtw00MOt7NGl8WdM7QcHIfq",
+      "start": "2026-09-25",
+      "end": "2026-12-24",
+      "memo": "가상 테스트 키 · 연간 구독",
+      "created": 1797692400000
+    },
+    {
+      "id": "demo11",
+      "type": "payment",
+      "name": "Stripe 테스트",
+      "provider": "Stripe",
+      "key": "sk_test_demo_288ne4GQnqBHoFK5Ew1mSXWANFcy",
+      "start": "2026-12-30",
+      "end": "2027-06-28",
+      "memo": "가상 테스트 키 · 월간 (종량제) 구독",
+      "created": 1797688800000
+    },
+    {
+      "id": "demo12",
+      "type": "payment",
+      "name": "카카오페이 연동",
+      "provider": "Kakao Pay",
+      "key": "kp_demo_qIIhitNgcPXoxw8bFXML5PuNrDFr",
+      "start": "2027-05-09",
+      "end": "2027-08-07",
+      "memo": "가상 테스트 키 · 연간 구독",
+      "created": 1797685200000
+    },
+    {
+      "id": "demo13",
+      "type": "data",
+      "name": "지도 API",
+      "provider": "Kakao",
+      "key": "kakao_map_demo_K9jCpJNc8JF0pO93BerQlkTCk6Y4",
+      "start": "2026-06-23",
+      "end": "2026-12-20",
+      "memo": "가상 테스트 키 · 월간 (종량제) 구독",
+      "created": 1797681600000
+    },
+    {
+      "id": "demo14",
+      "type": "data",
+      "name": "날씨 API",
+      "provider": "OpenWeather",
+      "key": "owm_demo_WuaeUeclys73nhe7B4VgmjELSghu",
+      "start": "2026-10-16",
+      "end": "2027-01-14",
+      "memo": "가상 테스트 키 · 연간 (팀) 구독",
+      "created": 1797678000000
+    },
+    {
+      "id": "demo15",
+      "type": "data",
+      "name": "공공데이터 포털",
+      "provider": "data.go.kr",
+      "key": "pub_demo_ffmHepsjpix92AdigKY4YJSLyfO7",
+      "start": "2026-07-02",
+      "end": "2026-12-29",
+      "memo": "가상 테스트 키 · 월간 (종량제) 구독",
+      "created": 1797674400000
+    },
+    {
+      "id": "demo16",
+      "type": "data",
+      "name": "환율 API",
+      "provider": "ExchangeRate",
+      "key": "fx_demo_j9sMs14OATmroX5H9blYVYfGIzEm",
+      "start": "2026-07-31",
+      "end": "2027-01-27",
+      "memo": "가상 테스트 키 · 월간 (종량제) 구독",
+      "created": 1797670800000
+    },
+    {
+      "id": "demo17",
+      "type": "social",
+      "name": "Slack 봇",
+      "provider": "Slack",
+      "key": "xoxb-demo-cXl22qisUOMI12AqDJP5tTKj6tzq",
+      "start": "2025-12-17",
+      "end": "2026-12-17",
+      "memo": "가상 테스트 키 · 분기 구독",
+      "created": 1797667200000
+    },
+    {
+      "id": "demo18",
+      "type": "social",
+      "name": "문자 발송",
+      "provider": "NHN Cloud",
+      "key": "sms_demo_1E8dAvccgKYY6Yb0YMmGZNG9xQW5",
+      "start": "2026-09-26",
+      "end": "2027-09-26",
+      "memo": "가상 테스트 키 · 월간 (종량제) 구독",
+      "created": 1797663600000
+    },
+    {
+      "id": "demo19",
+      "type": "social",
+      "name": "카카오 알림톡",
+      "provider": "Kakao",
+      "key": "alim_demo_gW2wt7OHR2U8TpbSGoDST9VnamWd",
+      "start": "2025-12-08",
+      "end": "2026-12-08",
+      "memo": "가상 테스트 키 · 연간 (팀) 구독",
+      "created": 1797660000000
+    },
+    {
+      "id": "demo20",
+      "type": "etc",
+      "name": "GitHub Actions",
+      "provider": "GitHub",
+      "key": "ghp_demoXiTGwlWq42t3o3rzU88vKpBmXVbu",
+      "start": "2025-12-15",
+      "end": "2027-12-15",
+      "memo": "가상 테스트 키 · 연간 (팀) 구독",
+      "created": 1797656400000
+    }
+  ]
+}
